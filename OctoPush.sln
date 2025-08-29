@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OctoPush", "OctoPush\OctoPush.csproj", "{D98413B1-E8D1-4C46-B7BE-38C7E065869D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D98413B1-E8D1-4C46-B7BE-38C7E065869D}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{D98413B1-E8D1-4C46-B7BE-38C7E065869D}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{D98413B1-E8D1-4C46-B7BE-38C7E065869D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D98413B1-E8D1-4C46-B7BE-38C7E065869D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D44A4114-E589-475E-84E0-337C8A599FB4}
+	EndGlobalSection
+EndGlobal

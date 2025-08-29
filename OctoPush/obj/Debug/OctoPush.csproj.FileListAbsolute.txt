@@ -1,0 +1,16 @@
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.csproj.AssemblyReference.cache
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.Properties.Resources.resources
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.csproj.GenerateResource.cache
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.csproj.CoreCompileInputs.cache
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\OctoPush.exe.config
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\OctoPush.exe
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\OctoPush.pdb
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\Newtonsoft.Json.dll
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\WebDav.Client.dll
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\Newtonsoft.Json.xml
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\WebDav.Client.pdb
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\bin\Debug\WebDav.Client.xml
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.csproj.Up2Date
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.exe
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.pdb
+D:\Project\Code Project\DX Project\OctoPush\OctoPush\obj\Debug\OctoPush.exe.config
